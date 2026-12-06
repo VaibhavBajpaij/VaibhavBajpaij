@@ -2,11 +2,11 @@
 
   <!-- Dynamic Typing SVG Header -->
   <a href="https://github.com/VaibhavBajpaij">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=740&lines=Hi+there%2C+I'm+Vaibhav+Bajpai+%F0%9F%91%8B;B.Tech+IT+(June+2026)+%7C+Software+%26+Mobile+Engineer;Merged+OSS+Contributor+(PostHog+%2B+Grafana+%2B+OWASP);Flutter%2FDart+%C2%B7+Full-Stack+(React%2FTS%2FPython%2FJava)+%C2%B7+AI;Published+Google+Play+App+(Alarm+Breaker)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=740&lines=Hi+there%2C+I'm+Vaibhav+Bajpai+%F0%9F%91%8B;B.Tech+IT+(June+2026)+%7C+Software+%26+Mobile+Engineer;Merged+OSS+Contributor+(PostHog+%2B+Grafana+%2B+OWASP);Flutter%2FDart+%C2%B7+Java%2FSpring+Boot+%C2%B7+TypeScript+%C2%B7+Applied+AI;Published+Google+Play+App+(Alarm+Breaker)" alt="Typing SVG" />
   </a>
 
   <p align="center">
-    <strong>Software Engineer · Mobile (Flutter/Dart & Kotlin) · Full-Stack & Applied AI</strong><br>
+    <strong>Software Engineer · Mobile (Flutter/Dart & Kotlin) · Distributed Backend (Java/Spring & FastAPI) · Full-Stack & Applied AI</strong><br>
     B.Tech in Information Technology (2022–2026 · Graduated June 2026) · NIET, Greater Noida (CGPA: 7.97 / 10.0)
   </p>
 
@@ -18,7 +18,13 @@
     <a href="https://www.linkedin.com/in/vaibhav-bajpai18"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://vaibhav-b.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Portfolio" /></a>
     <a href="https://leetcode.com/u/MrYodha"><img src="https://img.shields.io/badge/LeetCode-357%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-    <a href="mailto:vaibhavbajpaioffical800@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:vaibhav.bajpai.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=VaibhavBajpaij&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+    <img src="https://img.shields.io/github/followers/VaibhavBajpaij?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/stars/VaibhavBajpaij?affiliations=OWNER&style=flat-square&color=gold" alt="GitHub Stars" />
   </p>
 
 </div>
@@ -27,12 +33,13 @@
 
 ### 👨‍💻 About Me
 
-Software Engineer (**B.Tech IT, NIET Greater Noida — Graduated June 2026, CGPA 7.97 / 10.0**) focused on building tested mobile, full-stack web, and applied AI systems:
+Software Engineer (**B.Tech IT, NIET Greater Noida — Graduated June 2026, CGPA 7.97 / 10.0**) focused on building tested mobile, distributed backend, full-stack web, and applied AI systems:
 
 - 📱 **Published Flagship Android App ([Alarm Breaker on Google Play](https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge)):** Built with **Flutter / Dart** (Riverpod state management, **Drift SQLite** schema v5 migrations), **Google ML Kit Pose Detection**, **Firebase & Appwrite** social alarms, and native **Kotlin** Android foreground services, validated by **164 Dart unit and widget test suites**.
-- 🌐 **Open-Source Production Engineer (PostHog, Grafana Labs & OWASP Foundation — Merged):** Production-merged contributor to **PostHog** ([PR #5749](https://github.com/PostHog/posthog-js/pull/5749)), **Grafana Labs** ([PR #133](https://github.com/grafana/grafana-canvas-panel/pull/133)), and **OWASP Foundation** ([PR #760](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760)), with active contributions in **Flutter (Google)**, **Taranis AI**, and **Cal.com**.
+- 🌐 **Open-Source Production Engineer (PostHog, Grafana Labs & OWASP Foundation — Merged):** Production-merged contributor to **PostHog** ([PR #5749](https://github.com/PostHog/posthog-js/pull/5749)), **Grafana Labs** ([PR #133](https://github.com/grafana/grafana-canvas-panel/pull/133)), and **OWASP Foundation** ([PR #760](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760)), with active contributions in **Flutter (Google)**, **Taranis AI**, **LiteLLM**, **Cal.com**, **Twenty CRM**, and **Supabase**.
+- ⚙️ **Distributed Systems & FinTech Engineering:** Architected event-driven microservices with **Java 21, Spring Boot 3, Apache Kafka, Redis, PostgreSQL, and Resilience4j** ([`distributed-banking-ledger-engine`](https://github.com/VaibhavBajpaij/distributed-banking-ledger-engine) · [`nexusgate-api-gateway`](https://github.com/VaibhavBajpaij/nexusgate-api-gateway)) and a zero-dependency **Solana DEX & SPL Risk Terminal** ([`solpulse`](https://github.com/VaibhavBajpaij/solpulse)).
 - 🧠 **Ex-Post-Training LLM / AI Engineer Intern @ Ethara AI *(July 2026)*:** Contributed to post-training LLM evaluation harnesses, structured JSON verification rubrics, and asynchronous Python FastAPI evaluation workflows.
-- 🥗 **Food Intelligence AI Engine:** Built an end-to-end OCR extraction & nutritional validation pipeline indexing 16,500+ local products and 17,800+ USDA FoodData Central reference records. Implemented automated allergen detection and dietary persona compliance scoring (FSSAI/WHO guidelines).
+- 🥗 **Applied AI & Computer Vision Systems:** Built an 8-stage offline **Food Intelligence OCR Engine** (85k+ Open Food Facts & USDA records), **AI ATS Resume Screener** (Next.js 15 + Gemini 2.5 Flash), **AI Action Engine**, and **RAG PDFBot V3**.
 - 🧩 **Algorithmic Problem Solving:** **357+ LeetCode problems synced** ([`leetcode-solutions`](https://github.com/VaibhavBajpaij/leetcode-solutions) · [`dsa-patterns-hub`](https://github.com/VaibhavBajpaij/dsa-patterns-hub)).
 
 ---
@@ -43,14 +50,49 @@ Software Engineer (**B.Tech IT, NIET Greater Noida — Graduated June 2026, CGPA
   - Built and published **Alarm Breaker: Challenge Alarm** live on **Google Play Store** (`com.wakeforge.wakeforge`) using **Flutter, Dart, Riverpod, Drift SQLite**, on-device **Google ML Kit Pose Detection**, **Firebase** (Auth, FCM, Crashlytics), **Appwrite**, and native **Kotlin** foreground/boot services.
   - Engineered 10 wake-up challenge modes (squat/push-up camera detection, unique-solution Sudoku, QR/barcode scanner, pedometer, math, shake, memory, logic) backed by **164 unit & widget test files** and an automated **GitHub Actions FFmpeg pipeline** ([`alarm-breaker-media`](https://github.com/VaibhavBajpaij/alarm-breaker-media)).
 
-- **Open Source Contributor** — **[OWASP Foundation](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760)** *(Nov 2026 · Merged PR `#760`)*
-  - Aligned challenge and quiz submission rate-limiting with RFC 6585/7231 by returning HTTP `429 Too Many Requests` and standard `Retry-After` headers. Refactored client error handling and ensured 153 passing Vitest tests.
-
-- **Open Source Contributor** — **[Grafana Labs](https://github.com/grafana/grafana-canvas-panel/pull/133)** *(Nov 2026 · Merged PR `#133`)*
-  - Fixed `TextEdit` undefined `instanceState.selected` initialization crash and React 18 `StrictMode` RxJS `Subject` cleanup issues across `7` files (`+306/-20`), accompanied by Jest & Playwright E2E tests.
+- **Open Source Contributor** — **[PostHog](https://github.com/PostHog/posthog-js/pull/5749)** · **[OWASP Foundation](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760)** · **[Grafana Labs](https://github.com/grafana/grafana-canvas-panel/pull/133)** *(Merged)*
+  - **PostHog (`posthog-js` PR #5749):** Guaranteed `resetGroups()` purges persisted `$stored_group_properties` from `extensionData['featureFlags']`, preventing stale group evaluation state across sessions.
+  - **OWASP (`owasp-ctf-in-a-box` PR #760):** Standardized challenge/quiz submission rate-limiting with RFC 6585/7231 HTTP `429 Too Many Requests` and `Retry-After` headers across 153 passing Vitest tests.
+  - **Grafana Labs (`grafana-canvas-panel` PR #133):** Fixed `TextEdit` undefined `instanceState.selected` initialization crash and React 18 `StrictMode` RxJS `Subject` cleanup issues across `7` files (`+306/-20`), with Jest & Playwright E2E tests.
 
 - **Post-Training LLM / AI Engineer Intern** — **Ethara AI** *(July 2026 · Remote, India)*
   - Contributed to post-training LLM testing pipelines, structured JSON quality rubrics, and asynchronous Python FastAPI evaluation microservices.
+
+---
+
+### 🌟 Featured Projects & Engineering Portfolio
+
+#### 📱 Mobile & Cross-Platform Apps
+| Project | Tech Stack | Highlights | Link |
+| :--- | :--- | :--- | :---: |
+| **Alarm Breaker: Challenge Alarm** | Flutter, Dart, Riverpod, Drift SQLite, Google ML Kit, Kotlin, Firebase, Appwrite | Live Google Play app (`com.wakeforge.wakeforge`) with 10 challenge modes, Doze-resilient native Kotlin alarm services, social voice dares, and **164 test files**. | [Google Play](https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge) · [Media Pipeline](https://github.com/VaibhavBajpaij/alarm-breaker-media) |
+| **AI Action Engine (ReelCraft)** | Flutter, Dart, FastAPI, SQLAlchemy, faster-whisper, Sentence-Transformers | Cross-platform Flutter AI mobile assistant paired with an async FastAPI speech-to-text & semantic action backend. | [Source Code](https://github.com/VaibhavBajpaij/AI-Action-Engine) |
+
+#### ⚙️ Distributed Systems, FinTech & Web3
+| Project | Tech Stack | Highlights | Link |
+| :--- | :--- | :--- | :---: |
+| **Distributed Banking Ledger Engine** | Java 21, Spring Boot 3, Apache Kafka, Redis, PostgreSQL, Resilience4j | Event-driven banking & payment ledger engine with idempotent transaction processing, circuit breakers, and distributed caching. | [Source Code](https://github.com/VaibhavBajpaij/distributed-banking-ledger-engine) |
+| **NexusGate API Gateway** | Java, Spring Cloud Gateway, Redis, Resilience4j | Distributed reactive API gateway & rate-limiting mesh implementing Redis sliding-window throttling and fault tolerance. | [Source Code](https://github.com/VaibhavBajpaij/nexusgate-api-gateway) |
+| **SolPulse — Solana Risk Terminal** | Node.js 20+, CoinGecko API, Solana JSON-RPC, Phantom Wallet, `node:test` | Zero-dependency Solana DEX execution quality & liquidity risk terminal with constant-product slippage estimator and on-chain SPL Mint/Freeze authority audits. | [Source Code](https://github.com/VaibhavBajpaij/solpulse) |
+| **QueryOptiSimulator** | JavaScript, HTML/CSS, SQL Execution Plans | Interactive web-based SQL & database query optimization simulator for visualizing execution plans and indexing strategies. | [Source Code](https://github.com/VaibhavBajpaij/QueryOptiSimulatorwebapp) |
+
+#### 🧠 Applied AI, OCR & Automation Systems
+| Project | Tech Stack | Highlights | Link |
+| :--- | :--- | :--- | :---: |
+| **Food Intelligence AI Engine** | Python, PaddleOCR (PP-OCRv4), SQLite, Pydantic, Pytest, JSON Schema | Offline 8-stage food label OCR & nutrition evaluation pipeline indexing **85,000+** Open Food Facts, USDA FDC, and IFCT records. | [Source Code](https://github.com/VaibhavBajpaij/packege_Food_Scanner) · [Live UI](https://packegefoodscannerappuction-5qblmnylvbmzkenkcndj6n.streamlit.app/) |
+| **AI ATS Resume Screener** | Next.js 15, TypeScript, Gemini 2.5 Flash, PDF/DOCX Parser | AI-powered Applicant Tracking System & resume parser combining hybrid PDF/DOCX extraction with deterministic ATS scoring. | [Source Code](https://github.com/VaibhavBajpaij/ai-ats-resume-screener) |
+| **AI Micro-Influencer Outreach** | Python, FastAPI, Google Gemini, n8n, SQLite, OSINT | End-to-end AI micro-influencer discovery, OSINT profile enrichment, personalized email/DM generation, and n8n workflow automation. | [Source Code](https://github.com/VaibhavBajpaij/ai-micro-influencer-outreach-system) |
+| **Food Plate CV Scanner AI** | Python, Computer Vision, 3D Volume Estimation | End-to-end CV pipeline for food segmentation, 3D portion volume estimation, and nutritional analysis targeting 4GB VRAM & Android. | [Source Code](https://github.com/VaibhavBajpaij/food-plat-scanner-ai-model) |
+| **RAG PDFBot V3** | Python, FastAPI, LangChain, ChromaDB, Groq/Gemini, Streamlit | Decoupled async FastAPI `server/` + Streamlit `client/` architecture for PDF chunking, vector indexing, and `/chat` querying. | [Source Code](https://github.com/VaibhavBajpaij/RAGbot_using-fastAPI) |
+
+#### 🌐 Full-Stack Web, Tooling & Algorithms
+| Project | Tech Stack | Highlights | Link |
+| :--- | :--- | :--- | :---: |
+| **3D Portfolio & Smriti** | TypeScript, React 19, Redux Toolkit, Three.js, GSAP, Tailwind CSS | Interactive 3D developer portfolio and snippet manager deployed on Vercel with automated GitHub Actions CI. | [3D Portfolio](https://github.com/VaibhavBajpaij/Vaibhav_B) · [Smriti](https://github.com/VaibhavBajpaij/Smrit) |
+| **AgriShield** | React 18, TypeScript, Material UI, Node.js, Express, MongoDB, Razorpay | Full-stack AgriTech marketplace & AI crop price forecasting platform with Chart.js analytics, i18next, and JWT auth. | [Source Code](https://github.com/VaibhavBajpaij/Agrishield) |
+| **CodeCure Healthcare Portal** | Python, Flask, SQLAlchemy, Scikit-learn, TensorFlow, Plotly | Full-stack healthcare appointment, ReportLab prescription PDF, and symptom-based ML prediction platform (GFG x NIET Hackathon). | [Source Code](https://github.com/VaibhavBajpaij/CodeCure-Healthcare-Website-GFGXNIET) |
+| **ATS-Friendly Resume Builder** | Node.js, Express, Docker, PDF Export | Clean single-column ATS-compliant resume builder web application with Dockerized backend. | [Source Code](https://github.com/VaibhavBajpaij/ATS-FRIENDLY-RSEUME-BUILDER) |
+| **DSA & LeetCode Archive** | Python, Java, SQL, GitHub Actions | Automated archive of **357+ solved LeetCode problems** (447+ accepted solutions) and pattern-based DSA interview guides. | [LeetCode](https://github.com/VaibhavBajpaij/leetcode-solutions) · [DSA Hub](https://github.com/VaibhavBajpaij/dsa-patterns-hub) |
 
 ---
 
@@ -60,6 +102,7 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
 
 | Organization / Project | Tech Stack | Contribution & Engineering Highlights | Pull Request & Status |
 | :--- | :--- | :--- | :---: |
+| **[PostHog](https://github.com/PostHog)** <br> `posthog-js` (Official Web SDK · YC W20) | TypeScript, Browser SDK, Storage Isolation | **State Isolation on Reset Groups:** Guaranteed that `resetGroups()` purges persisted `$stored_group_properties` from `extensionData['featureFlags']` when flags are absent, preventing resurrection of obsolete group evaluation state across sessions. | [![Merged](https://img.shields.io/badge/PR_%235749-MERGED-success?style=flat-square&logo=github)](https://github.com/PostHog/posthog-js/pull/5749) |
 | **[OWASP Foundation](https://github.com/OWASP)** <br> `owasp-ctf-in-a-box` | TypeScript, Next.js, HTTP Standards, Vitest | **HTTP 429 Cooldown Standardization:** Aligned challenge and quiz submission rate-limiting with RFC 6585/7231; added standard `Retry-After` calculation; decoupled client event handlers with 153 passing Vitest tests. | [![Merged](https://img.shields.io/badge/PR_%23760-MERGED-success?style=flat-square&logo=github)](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760) |
 | **[Grafana Labs](https://github.com/grafana)** <br> `grafana-canvas-panel` | React 18, TypeScript, Grafana SDK, Jest | **React 18 StrictMode Lifecycle Guard:** Resolved `Cannot read properties of undefined` crash on unmounting inline editors; added defensive optional chaining, re-subscribed eventBus listeners in `componentDidMount`, and added Jest regression suites. | [![Merged](https://img.shields.io/badge/PR_%23133-MERGED-success?style=flat-square&logo=github)](https://github.com/grafana/grafana-canvas-panel/pull/133) |
 | **[Flutter / Google](https://github.com/flutter)** <br> `flutter/flutter` (181k★) | Dart, CLI Systems, TTY Architecture | **Process Stdio Inheritance & DI Architecture:** Restored ANSI colors and spinners in `flutter pub outdated`; refactored `Pub` factory to prevent production callers from hitting test mode, adding `@visibleForTesting` dependency injection (reviewed by Google Staff Engineer Ben Konyi). | [![Under Review](https://img.shields.io/badge/PR_%23196447-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/flutter/flutter/pull/196447) |
@@ -77,7 +120,6 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
 | **[Astro](https://github.com/withastro)** <br> `astro` (48k★) | TypeScript, Web Standards, View Transitions | **History State Synchronization Before Swap:** Added `beforeInsert` hook to `doSwap` in runtime transitions so history entry and address bar URL update before DOM insertion, ensuring custom elements observe the new URL during `connectedCallback`. | [![Under Review](https://img.shields.io/badge/PR_%2318745-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/withastro/astro/pull/18745) |
 | **[Jest / Meta](https://github.com/jestjs)** <br> `jest` (44k★) | TypeScript, Node.js, V8 Engine Slots, Jest | **Built-in Object Preservation in Cyclic Diffing:** Preserved `ArrayBuffer`, `DataView`, boxed primitives, and generator objects in `deepCyclicCopyReplaceable`, eliminating runtime TypeErrors during deep cyclic matcher diffs; covered by unit tests. | [![Under Review](https://img.shields.io/badge/PR_%2316564-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/jestjs/jest/pull/16564) |
 | **[Astro](https://github.com/withastro)** <br> `astro` (48k★) | TypeScript, Cloudflare Workers, Vite, Dev Server | **Cloudflare Prerendered Route Dev Matching:** Added companion fetch matching to `cf()` dev handler so custom Cloudflare Worker entrypoints properly serve prerendered pages without 404s; changeset included. | [![Under Review](https://img.shields.io/badge/PR_%2318747-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/withastro/astro/pull/18747) |
-| **[PostHog](https://github.com/PostHog)** <br> `posthog-js` (Official Web SDK · YC W20) | TypeScript, Browser SDK, Storage Isolation | **State Isolation on Reset Groups:** Guaranteed that `resetGroups()` purges persisted `$stored_group_properties` from `extensionData['featureFlags']` when flags are absent, preventing resurrection of obsolete group evaluation state across sessions (Merged into main). | [![Merged](https://img.shields.io/badge/PR_%235749-MERGED-success?style=flat-square&logo=github)](https://github.com/PostHog/posthog-js/pull/5749) |
 | **[Astro](https://github.com/withastro)** <br> `astro` (48k★) | TypeScript, Assets & Fonts, Node.js URL Handling | **Local Font File URL Loading:** Enabled npm font packages with `remote: false` to resolve `file:` URLs through `fileURLToPath()` and `#readFile` rather than throwing `TypeError: fetch failed` inside Node.js; changeset and tests included. | [![Under Review](https://img.shields.io/badge/PR_%2318750-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/withastro/astro/pull/18750) |
 | **[Docusaurus / Meta](https://github.com/meta)** <br> `docusaurus` (57k★) | TypeScript, CommonMark Fences, Markdown AST | **Code Fence Scope Isolation in Heading IDs:** Enforced CommonMark delimiter character and length tracking (`~~~` and ```` ````) across slug reservation and injection passes, preventing headings inside code examples from being modified or colliding. | [![Under Review](https://img.shields.io/badge/PR_%2313062-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/meta/docusaurus/pull/13062) |
 | **[TypeORM](https://github.com/typeorm)** <br> `typeorm` (34k★) | TypeScript, SQL / ORM Engines, MySQL / MariaDB | **Eager Relation Column Deduplication:** Prevented duplicate column aliases in queries with partial relation select, eager relations, and pagination on MySQL/MariaDB (`SelectQueryBuilder.ts`, unit test #13006). | [![Under Review](https://img.shields.io/badge/PR_%2313067-UNDER_REVIEW-yellow?style=flat-square&logo=github)](https://github.com/typeorm/typeorm/pull/13067) |
@@ -90,21 +132,6 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
 
 ---
 
-### 🌟 Featured Work & Repositories
-
-| Project | Tech Stack | Highlights | Link |
-| :--- | :--- | :--- | :---: |
-| **Alarm Breaker: Challenge Alarm** | Flutter, Dart, Riverpod, Drift SQLite, Google ML Kit, Kotlin, Firebase, Appwrite | Live Google Play app (`com.wakeforge.wakeforge`) with 10 challenge modes, Doze-resilient native Kotlin alarm services, social voice dares, and **164 test files**. | [Google Play Store](https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge) · [Media Pipeline](https://github.com/VaibhavBajpaij/alarm-breaker-media) |
-| **OWASP CTF in a Box (PR #760)** | TypeScript, Next.js, HTTP Standards, Vitest | Merged upstream standardization of HTTP `429 Too Many Requests` & `Retry-After` header for cooldown timers (closed Issue #753). | [Merged PR #760](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760) |
-| **Grafana Canvas Panel (PR #133)** | TypeScript, React 18, RxJS, Jest, Playwright | Merged upstream fix for `TextEdit` state initialization and `StrictMode` RxJS subscription teardown (`+306/-20`, `7` files). | [Merged PR #133](https://github.com/grafana/grafana-canvas-panel/pull/133) |
-| **Food Intelligence AI Engine** | Python, PaddleOCR (PP-OCRv4), SQLite, Pydantic, Pytest, JSON Schema | Offline 8-stage food label OCR & nutrition evaluation pipeline indexing **85,000+** Open Food Facts, USDA FDC, and IFCT records with unit & integration tests. | [Source Code](https://github.com/VaibhavBajpaij/packege_Food_Scanner) · [Production UI](https://packegefoodscannerappuction-5qblmnylvbmzkenkcndj6n.streamlit.app/) |
-| **RAG PDFBot V3** | Python, FastAPI, LangChain, Vector Store, Streamlit | Decoupled async FastAPI `server/` + Streamlit `client/` architecture for PDF chunking, vector indexing, and `/chat` querying. | [Source Code](https://github.com/VaibhavBajpaij/RAGbot_using-fastAPI) |
-| **AgriShield** | React 18, TypeScript, Material UI, Node.js, Express, MongoDB, JWT | Full-stack farmer-buyer web platform featuring Chart.js crop analytics, i18next localization, and JWT authentication. | [Source Code](https://github.com/VaibhavBajpaij/Agrishield) |
-| **CodeCure** | Python, Flask, SQLAlchemy, Scikit-learn, TensorFlow, Plotly | Full-stack healthcare appointment and symptom-based ML prediction platform (GFG x NIET Hackathon). | [Source Code](https://github.com/VaibhavBajpaij/CodeCure-Healthcare-Website-GFGXNIET) |
-| **Smriti & 3D Portfolio** | TypeScript, React 19, Redux Toolkit, Three.js, GSAP, Tailwind CSS | Deployed web applications on Vercel with automated GitHub Actions TypeScript/ESLint CI workflows. | [3D Portfolio](https://github.com/VaibhavBajpaij/Vaibhav_B) · [Smriti](https://github.com/VaibhavBajpaij/Smrit) |
-
----
-
 ### 🛠️ Verified Technical Stack
 
 <table>
@@ -113,7 +140,7 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
     <td>
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
@@ -125,6 +152,7 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
     <td><strong>Mobile & Frontend</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
@@ -133,26 +161,30 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
     </td>
   </tr>
   <tr>
-    <td><strong>Backend, Data & AI</strong></td>
+    <td><strong>Backend, Distributed & AI</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+      <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
       <img src="https://img.shields.io/badge/Google_ML_Kit-4285F4?style=flat-square&logo=google&logoColor=white" />
+      <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td><strong>Databases, Cloud & Testing</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/SQLite_&_Drift-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite_&_Drift-003B57?style=flat-square&logo=sqlite&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
       <img src="https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/Oracle_Cloud_(OCI)-F80000?style=flat-square&logo=oracle&logoColor=white" />
       <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
       <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
