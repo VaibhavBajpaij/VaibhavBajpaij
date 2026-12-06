@@ -17,6 +17,7 @@
     <a href="https://github.com/grafana/grafana-canvas-panel/pull/133"><img src="https://img.shields.io/badge/Grafana_OSS-PR_%23133_Merged-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana Merged PR #133" /></a>
     <a href="https://www.linkedin.com/in/vaibhav-bajpai18"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://vaibhav-b.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Portfolio" /></a>
+    <a href="https://cbdevstudio.in/"><img src="https://img.shields.io/badge/CB_Dev_Studio-Live-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="CB Dev Studio" /></a>
     <a href="https://leetcode.com/u/MrYodha"><img src="https://img.shields.io/badge/LeetCode-357%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
     <a href="mailto:vaibhav.bajpai.tech@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
@@ -39,14 +40,14 @@ Software Engineer (**B.Tech IT, NIET Greater Noida — Graduated June 2026, CGPA
 - 🌐 **Open-Source Production Engineer (PostHog, Grafana Labs & OWASP Foundation — Merged):** Production-merged contributor to **PostHog** ([PR #5749](https://github.com/PostHog/posthog-js/pull/5749)), **Grafana Labs** ([PR #133](https://github.com/grafana/grafana-canvas-panel/pull/133)), and **OWASP Foundation** ([PR #760](https://github.com/OWASP/owasp-ctf-in-a-box/pull/760)), with active contributions in **Flutter (Google)**, **Taranis AI**, **LiteLLM**, **Cal.com**, **Twenty CRM**, and **Supabase**.
 - ⚙️ **Distributed Systems & FinTech Engineering:** Architected event-driven microservices with **Java 21, Spring Boot 3, Apache Kafka, Redis, PostgreSQL, and Resilience4j** ([`distributed-banking-ledger-engine`](https://github.com/VaibhavBajpaij/distributed-banking-ledger-engine) · [`nexusgate-api-gateway`](https://github.com/VaibhavBajpaij/nexusgate-api-gateway)) and a zero-dependency **Solana DEX & SPL Risk Terminal** ([`solpulse`](https://github.com/VaibhavBajpaij/solpulse)).
 - 🧠 **Ex-Post-Training LLM / AI Engineer Intern @ Ethara AI *(July 2026)*:** Contributed to post-training LLM evaluation harnesses, structured JSON verification rubrics, and asynchronous Python FastAPI evaluation workflows.
-- 🥗 **Applied AI & Computer Vision Systems:** Built an 8-stage offline **Food Intelligence OCR Engine** (85k+ Open Food Facts & USDA records), **AI ATS Resume Screener** (Next.js 15 + Gemini 2.5 Flash), **AI Action Engine**, and **RAG PDFBot V3**.
+- 🥗 **Applied AI & Computer Vision Systems:** Built an 8-stage offline **Food Intelligence OCR Engine** (85k+ Open Food Facts & USDA records), **AI ATS Resume Screener** ([Live](https://ai-ats-resume-screener.vercel.app/) · Next.js 15 + Gemini 2.5 Flash), **AI Action Engine**, and **RAG PDFBot V3**.
 - 🧩 **Algorithmic Problem Solving:** **357+ LeetCode problems synced** ([`leetcode-solutions`](https://github.com/VaibhavBajpaij/leetcode-solutions) · [`dsa-patterns-hub`](https://github.com/VaibhavBajpaij/dsa-patterns-hub)).
 
 ---
 
 ### 💼 Experience & Open Source
 
-- **Mobile & Full-Stack Software Developer** — **CB Dev Studio** *(Aug 2026 – Present · Independent Product Studio)*
+- **Mobile & Full-Stack Software Developer** — **[CB Dev Studio](https://cbdevstudio.in/)** *(Aug 2026 – Present · Independent Product Studio)*
   - Built and published **Alarm Breaker: Challenge Alarm** live on **Google Play Store** (`com.wakeforge.wakeforge`) using **Flutter, Dart, Riverpod, Drift SQLite**, on-device **Google ML Kit Pose Detection**, **Firebase** (Auth, FCM, Crashlytics), **Appwrite**, and native **Kotlin** foreground/boot services.
   - Engineered 10 wake-up challenge modes (squat/push-up camera detection, unique-solution Sudoku, QR/barcode scanner, pedometer, math, shake, memory, logic) backed by **164 unit & widget test files** and an automated **GitHub Actions FFmpeg pipeline** ([`alarm-breaker-media`](https://github.com/VaibhavBajpaij/alarm-breaker-media)).
 
@@ -63,35 +64,37 @@ Software Engineer (**B.Tech IT, NIET Greater Noida — Graduated June 2026, CGPA
 ### 🌟 Featured Projects & Engineering Portfolio
 
 #### 📱 Mobile & Cross-Platform Apps
-| Project | Tech Stack | Highlights | Link |
+| Project | Tech Stack | Highlights | Live & GitHub |
 | :--- | :--- | :--- | :---: |
-| **Alarm Breaker: Challenge Alarm** | Flutter, Dart, Riverpod, Drift SQLite, Google ML Kit, Kotlin, Firebase, Appwrite | Live Google Play app (`com.wakeforge.wakeforge`) with 10 challenge modes, Doze-resilient native Kotlin alarm services, social voice dares, and **164 test files**. | [Google Play](https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge) · [Media Pipeline](https://github.com/VaibhavBajpaij/alarm-breaker-media) |
-| **AI Action Engine (ReelCraft)** | Flutter, Dart, FastAPI, SQLAlchemy, faster-whisper, Sentence-Transformers | Cross-platform Flutter AI mobile assistant paired with an async FastAPI speech-to-text & semantic action backend. | [Source Code](https://github.com/VaibhavBajpaij/AI-Action-Engine) |
+| **Alarm Breaker: Challenge Alarm** | Flutter, Dart, Riverpod, Drift SQLite, Google ML Kit, Kotlin, Firebase, Appwrite | Live Google Play app (`com.wakeforge.wakeforge`) with 10 challenge modes, Doze-resilient native Kotlin alarm services, social voice dares, and **164 test files**. | [Live App](https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge) · [Studio](https://cbdevstudio.in/) · [GitHub](https://github.com/VaibhavBajpaij/alarm-breaker-media) |
+| **AI Action Engine (ReelCraft)** | Flutter, Dart, FastAPI, SQLAlchemy, faster-whisper, Sentence-Transformers | Cross-platform Flutter AI mobile assistant paired with an async FastAPI speech-to-text & semantic action backend. | [GitHub](https://github.com/VaibhavBajpaij/AI-Action-Engine) |
 
 #### ⚙️ Distributed Systems, FinTech & Web3
-| Project | Tech Stack | Highlights | Link |
+| Project | Tech Stack | Highlights | Live & GitHub |
 | :--- | :--- | :--- | :---: |
-| **Distributed Banking Ledger Engine** | Java 21, Spring Boot 3, Apache Kafka, Redis, PostgreSQL, Resilience4j | Event-driven banking & payment ledger engine with idempotent transaction processing, circuit breakers, and distributed caching. | [Source Code](https://github.com/VaibhavBajpaij/distributed-banking-ledger-engine) |
-| **NexusGate API Gateway** | Java, Spring Cloud Gateway, Redis, Resilience4j | Distributed reactive API gateway & rate-limiting mesh implementing Redis sliding-window throttling and fault tolerance. | [Source Code](https://github.com/VaibhavBajpaij/nexusgate-api-gateway) |
-| **SolPulse — Solana Risk Terminal** | Node.js 20+, CoinGecko API, Solana JSON-RPC, Phantom Wallet, `node:test` | Zero-dependency Solana DEX execution quality & liquidity risk terminal with constant-product slippage estimator and on-chain SPL Mint/Freeze authority audits. | [Source Code](https://github.com/VaibhavBajpaij/solpulse) |
-| **QueryOptiSimulator** | JavaScript, HTML/CSS, SQL Execution Plans | Interactive web-based SQL & database query optimization simulator for visualizing execution plans and indexing strategies. | [Source Code](https://github.com/VaibhavBajpaij/QueryOptiSimulatorwebapp) |
+| **Distributed Banking Ledger Engine** | Java 21, Spring Boot 3, Apache Kafka, Redis, PostgreSQL, Resilience4j | Event-driven banking & payment ledger engine with idempotent transaction processing, circuit breakers, and distributed caching. | [GitHub](https://github.com/VaibhavBajpaij/distributed-banking-ledger-engine) |
+| **NexusGate API Gateway** | Java, Spring Cloud Gateway, Redis, Resilience4j | Distributed reactive API gateway & rate-limiting mesh implementing Redis sliding-window throttling and fault tolerance. | [GitHub](https://github.com/VaibhavBajpaij/nexusgate-api-gateway) |
+| **SolPulse — Solana Risk Terminal** | Node.js 20+, CoinGecko API, Solana JSON-RPC, Phantom Wallet, `node:test` | Zero-dependency Solana DEX execution quality & liquidity risk terminal with constant-product slippage estimator and on-chain SPL Mint/Freeze authority audits. | [GitHub](https://github.com/VaibhavBajpaij/solpulse) |
+| **QueryOptiSimulator** | JavaScript, HTML/CSS, SQL Execution Plans | Interactive web-based SQL & database query optimization simulator for visualizing execution plans and indexing strategies. | [GitHub](https://github.com/VaibhavBajpaij/QueryOptiSimulatorwebapp) |
 
 #### 🧠 Applied AI, OCR & Automation Systems
-| Project | Tech Stack | Highlights | Link |
+| Project | Tech Stack | Highlights | Live & GitHub |
 | :--- | :--- | :--- | :---: |
-| **Food Intelligence AI Engine** | Python, PaddleOCR (PP-OCRv4), SQLite, Pydantic, Pytest, JSON Schema | Offline 8-stage food label OCR & nutrition evaluation pipeline indexing **85,000+** Open Food Facts, USDA FDC, and IFCT records. | [Source Code](https://github.com/VaibhavBajpaij/packege_Food_Scanner) · [Live UI](https://packegefoodscannerappuction-5qblmnylvbmzkenkcndj6n.streamlit.app/) |
-| **AI ATS Resume Screener** | Next.js 15, TypeScript, Gemini 2.5 Flash, PDF/DOCX Parser | AI-powered Applicant Tracking System & resume parser combining hybrid PDF/DOCX extraction with deterministic ATS scoring. | [Source Code](https://github.com/VaibhavBajpaij/ai-ats-resume-screener) |
-| **AI Micro-Influencer Outreach** | Python, FastAPI, Google Gemini, n8n, SQLite, OSINT | End-to-end AI micro-influencer discovery, OSINT profile enrichment, personalized email/DM generation, and n8n workflow automation. | [Source Code](https://github.com/VaibhavBajpaij/ai-micro-influencer-outreach-system) |
-| **Food Plate CV Scanner AI** | Python, Computer Vision, 3D Volume Estimation | End-to-end CV pipeline for food segmentation, 3D portion volume estimation, and nutritional analysis targeting 4GB VRAM & Android. | [Source Code](https://github.com/VaibhavBajpaij/food-plat-scanner-ai-model) |
-| **RAG PDFBot V3** | Python, FastAPI, LangChain, ChromaDB, Groq/Gemini, Streamlit | Decoupled async FastAPI `server/` + Streamlit `client/` architecture for PDF chunking, vector indexing, and `/chat` querying. | [Source Code](https://github.com/VaibhavBajpaij/RAGbot_using-fastAPI) |
+| **AI ATS Resume Screener** | Next.js 15, TypeScript, Gemini 2.5 Flash, PDF/DOCX Parser | AI-powered Applicant Tracking System & resume parser combining hybrid PDF/DOCX extraction with deterministic ATS scoring. | [Live Demo](https://ai-ats-resume-screener.vercel.app/) · [GitHub](https://github.com/VaibhavBajpaij/ai-ats-resume-screener) |
+| **Food Intelligence AI Engine** | Python, PaddleOCR (PP-OCRv4), SQLite, Pydantic, Pytest, JSON Schema | Offline 8-stage food label OCR & nutrition evaluation pipeline indexing **85,000+** Open Food Facts, USDA FDC, and IFCT records. | [GitHub](https://github.com/VaibhavBajpaij/packege_Food_Scanner) |
+| **AI Micro-Influencer Outreach** | Python, FastAPI, Google Gemini, n8n, SQLite, OSINT | End-to-end AI micro-influencer discovery, OSINT profile enrichment, personalized email/DM generation, and n8n workflow automation. | [GitHub](https://github.com/VaibhavBajpaij/ai-micro-influencer-outreach-system) |
+| **Food Plate CV Scanner AI** | Python, Computer Vision, 3D Volume Estimation | End-to-end CV pipeline for food segmentation, 3D portion volume estimation, and nutritional analysis targeting 4GB VRAM & Android. | [GitHub](https://github.com/VaibhavBajpaij/food-plat-scanner-ai-model) |
+| **RAG PDFBot V3** | Python, FastAPI, LangChain, ChromaDB, Groq/Gemini, Streamlit | Decoupled async FastAPI `server/` + Streamlit `client/` architecture for PDF chunking, vector indexing, and `/chat` querying. | [GitHub](https://github.com/VaibhavBajpaij/RAGbot_using-fastAPI) |
 
 #### 🌐 Full-Stack Web, Tooling & Algorithms
-| Project | Tech Stack | Highlights | Link |
+| Project | Tech Stack | Highlights | Live & GitHub |
 | :--- | :--- | :--- | :---: |
-| **3D Portfolio & Smriti** | TypeScript, React 19, Redux Toolkit, Three.js, GSAP, Tailwind CSS | Interactive 3D developer portfolio and snippet manager deployed on Vercel with automated GitHub Actions CI. | [3D Portfolio](https://github.com/VaibhavBajpaij/Vaibhav_B) · [Smriti](https://github.com/VaibhavBajpaij/Smrit) |
-| **AgriShield** | React 18, TypeScript, Material UI, Node.js, Express, MongoDB, Razorpay | Full-stack AgriTech marketplace & AI crop price forecasting platform with Chart.js analytics, i18next, and JWT auth. | [Source Code](https://github.com/VaibhavBajpaij/Agrishield) |
-| **CodeCure Healthcare Portal** | Python, Flask, SQLAlchemy, Scikit-learn, TensorFlow, Plotly | Full-stack healthcare appointment, ReportLab prescription PDF, and symptom-based ML prediction platform (GFG x NIET Hackathon). | [Source Code](https://github.com/VaibhavBajpaij/CodeCure-Healthcare-Website-GFGXNIET) |
-| **ATS-Friendly Resume Builder** | Node.js, Express, Docker, PDF Export | Clean single-column ATS-compliant resume builder web application with Dockerized backend. | [Source Code](https://github.com/VaibhavBajpaij/ATS-FRIENDLY-RSEUME-BUILDER) |
+| **3D Interactive Portfolio** | TypeScript, React 19, Three.js, GSAP, Vite, Tailwind CSS | Interactive 3D software developer portfolio with physics, smooth animations, and automated GitHub Actions CI. | [Live Site](https://vaibhav-b.vercel.app/) · [GitHub](https://github.com/VaibhavBajpaij/Vaibhav_B) |
+| **Smriti — Snippet & Paste Manager** | TypeScript, React 19, Redux Toolkit, Tailwind CSS | Modern code snippet and note manager with persistent local storage, instant search, and shareable pastes. | [Live Demo](https://smrit.vercel.app/) · [GitHub](https://github.com/VaibhavBajpaij/Smrit) |
+| **AgriShield** | React 18, TypeScript, Material UI, Node.js, Express, MongoDB, Razorpay | Full-stack AgriTech marketplace & AI crop price forecasting platform with Chart.js analytics, i18next, and JWT auth. | [Live Demo](https://agrishield.vercel.app/) · [GitHub](https://github.com/VaibhavBajpaij/Agrishield) |
+| **N-Queens Backtracking Visualizer** | JavaScript, HTML5, CSS3 | Step-by-step recursive backtracking visualizer with adjustable speed controls for N-Queens solutions. | [Live Demo](https://n-queens-puzzle-byvb.vercel.app/) · [GitHub](https://github.com/VaibhavBajpaij/N-Queens-PuzzleBYVB) |
+| **CodeCure Healthcare Portal** | Python, Flask, SQLAlchemy, Scikit-learn, TensorFlow, Plotly | Full-stack healthcare appointment, ReportLab prescription PDF, and symptom-based ML prediction platform (GFG x NIET Hackathon). | [GitHub](https://github.com/VaibhavBajpaij/CodeCure-Healthcare-Website-GFGXNIET) |
+| **ATS-Friendly Resume Builder** | Node.js, Express, Docker, PDF Export | Clean single-column ATS-compliant resume builder web application with Dockerized backend. | [GitHub](https://github.com/VaibhavBajpaij/ATS-FRIENDLY-RSEUME-BUILDER) |
 | **DSA & LeetCode Archive** | Python, Java, SQL, GitHub Actions | Automated archive of **357+ solved LeetCode problems** (447+ accepted solutions) and pattern-based DSA interview guides. | [LeetCode](https://github.com/VaibhavBajpaij/leetcode-solutions) · [DSA Hub](https://github.com/VaibhavBajpaij/dsa-patterns-hub) |
 
 ---
