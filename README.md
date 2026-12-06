@@ -28,6 +28,17 @@
     <img src="https://img.shields.io/github/stars/VaibhavBajpaij?affiliations=OWNER&style=flat-square&color=gold" alt="GitHub Stars" />
   </p>
 
+  <h4>🚀 Live Production Deployments (Click to Try)</h4>
+  <p align="center">
+    <a href="https://play.google.com/store/apps/details?id=com.wakeforge.wakeforge"><img src="https://img.shields.io/badge/📱_Alarm_Breaker-Google_Play-01875F?style=flat-square" /></a>
+    <a href="https://vaibhav-b.vercel.app/"><img src="https://img.shields.io/badge/🌐_3D_Portfolio-Vercel-00D2FF?style=flat-square" /></a>
+    <a href="https://ai-ats-resume-screener.vercel.app/"><img src="https://img.shields.io/badge/🤖_AI_ATS_Screener-Vercel-6366F1?style=flat-square" /></a>
+    <a href="https://agrishield.vercel.app/"><img src="https://img.shields.io/badge/🌾_AgriShield-Vercel-16A34A?style=flat-square" /></a>
+    <a href="https://smrit.vercel.app/"><img src="https://img.shields.io/badge/📝_Smriti_Notes-Vercel-F59E0B?style=flat-square" /></a>
+    <a href="https://n-queens-puzzle-byvb.vercel.app/"><img src="https://img.shields.io/badge/♟️_N--Queens_Visualizer-Vercel-8B5CF6?style=flat-square" /></a>
+    <a href="https://cbdevstudio.in/"><img src="https://img.shields.io/badge/🏢_CB_Dev_Studio-Live-111827?style=flat-square" /></a>
+  </p>
+
 </div>
 
 ---
@@ -222,4 +233,16 @@ Active contributor to tier-1 developer tools, cybersecurity infrastructure, and 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VaibhavBajpaij&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VaibhavBajpaij&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VaibhavBajpaij&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaibhavBajpaij&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph" />
 </div>
